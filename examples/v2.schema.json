@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "required": ["id", "status", "priority"],
+  "properties": {
+    "id": { "type": "integer" },
+    "status": { "type": "string", "enum": ["open"] },
+    "priority": { "type": "string" }
+  }
+}
