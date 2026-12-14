@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: schemadiff
+        name: SchemaDiff
+        entry: pytest -q
+        language: system
+        pass_filenames: false
